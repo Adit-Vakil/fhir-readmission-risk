@@ -1,0 +1,16 @@
+# Data — never commit synthetic EHR output or caches
+data/
+tools/*.jar
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Secrets
+.env
+
+# OS
+.DS_Store

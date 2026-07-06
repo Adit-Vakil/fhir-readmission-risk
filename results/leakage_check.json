@@ -1,0 +1,17 @@
+{
+  "n_index": 7258,
+  "feature_sources_checked": [
+    "comorbidity_dx",
+    "medications",
+    "obs_bnp",
+    "obs_creatinine",
+    "obs_dbp",
+    "obs_sbp",
+    "prior_encounters"
+  ],
+  "n_timestamp_violations": 0,
+  "violations_sample": [],
+  "min_margin_seconds_before_window": 0.0,
+  "readmissions_at_or_before_window_start": 0,
+  "passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "row_counts": {
+    "patient": 11558,
+    "encounter": 693129,
+    "condition": 419486,
+    "observation": 8756079,
+    "medication_request": 582977
+  },
+  "referential_integrity": {
+    "encounter.patient_id->patient": 0,
+    "condition.patient_id->patient": 0,
+    "condition.encounter_id->encounter": 0,
+    "observation.patient_id->patient": 0,
+    "observation.encounter_id->encounter": 0,
+    "medication_request.patient_id->patient": 0,
+    "medication_request.encounter_id->encounter": 0
+  },
+  "observation_null_value_pct": 38.675,
+  "duplicate_pks": {
+    "patient": 0,
+    "encounter": 0,
+    "condition": 0,
+    "observation": 0,
+    "medication_request": 0
+  },
+  "total_orphaned_fks": 0
+}

@@ -1,0 +1,57 @@
+{
+  "cv": "StratifiedGroupKFold(n_splits=5) grouped by patient_id",
+  "primary_metrics": [
+    "AUROC",
+    "AUPRC"
+  ],
+  "note": "Accuracy intentionally omitted: ~16% positive class, imbalanced.",
+  "positive_rate": 0.1627,
+  "auprc_no_skill_baseline": 0.1627,
+  "models": {
+    "logistic_regression": {
+      "auroc_per_fold": [
+        0.5636,
+        0.5878,
+        0.5074,
+        0.578,
+        0.5014
+      ],
+      "auprc_per_fold": [
+        0.1696,
+        0.1828,
+        0.1583,
+        0.187,
+        0.1518
+      ],
+      "auroc_mean": 0.5476,
+      "auroc_std": 0.0362,
+      "auprc_mean": 0.1699,
+      "auprc_std": 0.0136
+    },
+    "xgboost": {
+      "auroc_per_fold": [
+        0.8015,
+        0.8186,
+        0.735,
+        0.8103,
+        0.7825
+      ],
+      "auprc_per_fold": [
+        0.3701,
+        0.4044,
+        0.2883,
+        0.4279,
+        0.4133
+      ],
+      "auroc_mean": 0.7896,
+      "auroc_std": 0.0298,
+      "auprc_mean": 0.3808,
+      "auprc_std": 0.05
+    }
+  },
+  "leakage_sanity_check": {
+    "auroc_leakage_threshold": 0.9,
+    "best_mean_auroc": 0.7896,
+    "triggered": false
+  }
+}

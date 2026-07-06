@@ -1,0 +1,4 @@
+# Optional: install only if targeting Snowflake instead of the DuckDB default.
+#   pip install -r requirements-snowflake.txt
+# Then set WAREHOUSE_BACKEND=snowflake and the SNOWFLAKE_* vars in .env
+snowflake-connector-python>=3.12
